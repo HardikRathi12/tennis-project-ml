@@ -1,0 +1,28 @@
+# === Virtual environments ===
+.venv/
+venv/
+
+# === Editor settings ===
+.vscode/
+
+# === Compiled python files ===
+__pycache__/
+*.pyc
+*.pyo
+
+# === System files ===
+.DS_Store
+
+# === Machine learning artifacts ===
+*.pt
+runs/
+models/
+training/
+tennis-ball-detection-6/
+tracker_stubs/
+data/
+input_videos/
+output_videos/
+
+# === Git internal folder (in case of reinit) ===
+.git/
